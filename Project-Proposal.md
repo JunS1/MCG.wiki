@@ -57,5 +57,5 @@ Data will be taken from https://www.gapminder.org/data/ under the _Environment_ 
 No questions at the moment.
 
 ### 7.0 References <br>
-1. Figure 1 - The World Bank. “Forest Area (% of Land Area).” Actualitix World Data and Statistics, en.actualitix.com/country/wld/forest-area-by-country.php. <br>
+1. Figure 1 - The World Bank. “Forest Area (% of Land Area).” Actualitix World Data and Statistics, https://en.actualitix.com/country/wld/forest-area-by-country.php. <br>
 2. 
