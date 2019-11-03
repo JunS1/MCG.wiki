@@ -42,6 +42,7 @@ Data will be taken from https://www.gapminder.org/data/ under the _Environment_ 
 
 ### 4.0 Info Visualizations <br>
 ![Forest Area Coverage](https://en.actualitix.com/doc/maps/wld/world-map-forest-area-by-country.jpg)
+This map shows the percentage of forest coerage around the globe. Our group intends to replicate a similar interactive visualization for our project. (Source: _The World Bank_)
 
 ### 5.0 Team Coordination <br>
 * Weekly Meetings: We will meet on Fridays from 4:30-6:00 every week and will schedule more meetings if necessary later during the quarter. <br>
