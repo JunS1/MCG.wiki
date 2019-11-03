@@ -12,8 +12,8 @@ Autumn 2019 <br>
 
 ### 1.0 Introduction <br>
 **1.1 Problem Situation** <br> 
-_Stakeholders:_ Organisms that are native to the forests (plants and animals), indigenous people that live nearby, loggers, miners, farmers/cattle ranchers, and the government.
-_Setting:_ Forests across 189 different countries.
+_Stakeholders:_ Organisms that are native to the forests (plants and animals), indigenous people that live nearby, loggers, miners, farmers/cattle ranchers, and the government. <br>
+_Setting:_ Forests across 189 different countries. <br>
 _Policy and Ethics:_ Deforestation is leading to other environmental issues such as climate change by increasing the amount of carbon dioxide in the atmosphere. Also, as more animals are forced out of their habitats, it is creating a larger risk for species extinction. There have been policies issued by the UN to address this issue, such as the Paris Agreement created to address climate change by focusing on greenhouse gas emissions. 
 
 **1.2 What is the Problem?** <br>
