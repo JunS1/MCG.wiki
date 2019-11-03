@@ -49,4 +49,13 @@ A data set containing the total area of forest land (in hectares) with native sp
    * Molly R. Kappes: To gain skills in data analysis using R and apply them to effectively gain insight on real world problems. <br>
    * Jun Song: To apply my knowledge of R to better communicate data sets to others. <br>
    * Zachary F. Shansory: To improve my skills for parsing through datasets and obtaining values such as means, standard deviations, and more. Learning how to process data into impressive visualizations. <br>
-   * Drishti Vidyarthi: To learn how to analyze and understand data better using R. I also want to understand how studying these large sets of data can help us find solutions to larger scale problems. 
+   * Drishti Vidyarthi: To learn how to analyze and understand data better using R. I also want to understand how studying these large sets of data can help us find solutions to larger scale problems. <br>
+* Communication Platform: We will be using a group text message chat to update each other on project changes, meetings, and anything else concerning the project. Our group will be meeting at least once a week to work on the project. <br>
+* Feedback/Communication Standards: We will do our best to divide the work and complete our assigned tasks in a timely manner. We will then look over each other’s work to make sure everything matches in our project and is running smoothly. We will provide one another with constructive criticism and help each other when needed. At our meetings we will delegate tasks, brainstorm ideas, and make plans for the following week.
+
+### 6.0 Questions for Teaching Team 
+No questions at the moment.
+
+### 7.0 References <br>
+1. Figure 1 - The World Bank. “Forest Area (% of Land Area).” Actualitix World Data and Statistics, en.actualitix.com/country/wld/forest-area-by-country.php. <br>
+2. 
