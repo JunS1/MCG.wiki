@@ -32,13 +32,13 @@ We will address this problem by understanding how the rates of deforestation hav
 ### 3.0 Possible Data Sets <br>
 Data will be taken from https://www.gapminder.org/data/ under the _Environment_ → _Forestry_ tabs <br>
 **Data Set #1: Forest Coverage** <br>
-A data set containing the percentage of total land area that has been covered with forest during the given year. Each row represents a different country while the columns represent different years. The years span from 1990 - 2015.
+- A data set containing the percentage of total land area that has been covered with forest during the given year. Each row represents a different country while the columns represent different years. The years span from 1990 - 2015.
 
 **Data Set #2: Wood Removal** <br>
-A data set containing the amount of wood removed (volume of round wood over bark) for production of goods and services. Similar to the first data set, each row represents a different country and the columns represent different years. The years span from 1990 - 2011.
+- A data set containing the amount of wood removed (volume of round wood over bark) for production of goods and services. Similar to the first data set, each row represents a different country and the columns represent different years. The years span from 1990 - 2011.
 
 **Data Set #3: Primary Forest Area** <br>
-A data set containing the total area of forest land (in hectares) with native species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed. The rows are different countries while the columns are different years. The years span from 1990 - 2015.
+- A data set containing the total area of forest land (in hectares) with native species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed. The rows are different countries while the columns are different years. The years span from 1990 - 2015.
 
 ### 4.0 Info Visualizations <br>
      
