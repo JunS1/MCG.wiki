@@ -41,7 +41,7 @@ Data will be taken from https://www.gapminder.org/data/ under the _Environment_ 
 - A data set containing the total area of forest land (in hectares) with native species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed. The rows are different countries while the columns are different years. The years span from 1990 - 2015.
 
 ### 4.0 Info Visualizations <br>
-     
+![Forest Area Coverage](https://en.actualitix.com/doc/maps/wld/world-map-forest-area-by-country.jpg)
 
 ### 5.0 Team Coordination <br>
 * Weekly Meetings: We will meet on Fridays from 4:30-6:00 every week and will schedule more meetings if necessary later during the quarter. <br>
