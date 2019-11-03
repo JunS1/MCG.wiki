@@ -1,4 +1,4 @@
-# Effects on Deforestation Worldwide
+# Effects of Deforestation Worldwide
 
 **Code Name:** Deforest-MCG
 
