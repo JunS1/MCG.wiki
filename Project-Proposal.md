@@ -42,10 +42,10 @@ Data will be taken from https://www.gapminder.org/data/ under the _Environment_ 
 
 ### 4.0 Info Visualizations <br>
 ![Forest Area Coverage](https://en.actualitix.com/doc/maps/wld/world-map-forest-area-by-country.jpg)
-This map shows the percentage of forest coerage around the globe. Our group intends to replicate a similar interactive visualization for our project. (Source: _The World Bank_)
+**_Figure 1_**: This map shows the percentage of forest coerage around the globe. Our group intends to replicate a similar interactive visualization for our project. (Source: _The World Bank_)
 
 ![Deforestation Visualization](https://www.maplecroft.com/siteassets/images/risk-indices--product-images/cms_global_dfr_q2_v03.png)
-This map shows areas with risks of deforestation. The intensity of the risk is indicated by the color shown on the Deforestation Index Scale. Our group plans to create a similar visualization with our wood removal data set. (Source: _Verisk Maplescroft_)
+**_Figure 2_**: This map shows areas with risks of deforestation. The intensity of the risk is indicated by the color shown on the Deforestation Index Scale. Our group plans to create a similar visualization with our wood removal data set. (Source: _Verisk Maplescroft_)
 
 ### 5.0 Team Coordination <br>
 * Weekly Meetings: We will meet on Fridays from 4:30-6:00 every week and will schedule more meetings if necessary later during the quarter. <br>
@@ -62,4 +62,4 @@ No questions at the moment.
 
 ### 7.0 References <br>
 1. Figure 1 - The World Bank. “Forest Area (% of Land Area).” Actualitix World Data and Statistics, https://en.actualitix.com/country/wld/forest-area-by-country.php. <br>
-2. 
+2. Figure 2 - Verisk Maplecroft. "Deforestation Index 2019." https://www.maplecroft.com/risk-indices/deforestation-index/
