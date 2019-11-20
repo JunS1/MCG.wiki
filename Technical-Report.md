@@ -43,24 +43,31 @@ Card 3:
 Data Wrangling: We organized the data by creating an Excel spreadsheet and formatted the data from Gapminder to fit within each cell. Blank values from the datasets were not included when doing data wrangling/analysis. Then, we were able to convert the spreadsheet into a comma-separated values (csv) file which could be used in Rstudio. 
 
 ### 4.0 Info Visualizations <br>
-![Forest Area Coverage](https://en.actualitix.com/doc/maps/wld/world-map-forest-area-by-country.jpg)
-**_Figure 1_**: This map shows the percentage of forest coerage around the globe. Our group intends to replicate a similar interactive visualization for our project. (Source: _The World Bank_)
+_Forest Coverage Visualization_: A choropleth world map was chosen to visualize the forest coverage dataset in order to allow the user to easily see the trends in forest coverage in different countries over time. The user toggles which year’s data they want to see on the map, which has each country change shade on a continuous scale depending on the percentage of forest coverage for that year. This way, the user is able to visually see the differences in forest coverage over any year interval between 1990-2015. This is intended to address the research question regarding deforestation rates over time, and the effectiveness of current measures to reduce deforestation throughout the world. <br>
 
-![Deforestation Visualization](https://www.maplecroft.com/siteassets/images/risk-indices--product-images/cms_global_dfr_q2_v03.png)
-**_Figure 2_**: This map shows areas with risks of deforestation. The intensity of the risk is indicated by the color shown on the Deforestation Index Scale. Our group plans to create a similar visualization with our wood removal data set. (Source: _Verisk Maplescroft_)
+_Wood Removal Visualization_: For our wood removal visualization, we wanted to see the trend of the wood removal over the course of the years from 1990 - 2011. Thus, I chose a scatter plot to easily show the trend. The user is able to decide which country they want to look at. By selecting a country, it displays a unique scatter plot. Our original plan was to have the user select a year, and show a world map of the wood removal, but we thought using a scatter plot to display the information was better to visualize the trend. This visualization will allow us to answer how much wood removal has been increasing over the years and why that is a problem. <br>
 
-### 5.0 Team Coordination <br>
-* Weekly Meetings: We will meet on Fridays from 4:30-6:00 every week and will schedule more meetings if necessary later during the quarter. <br>
-* Individual Goals <br>
-   * Molly R. Kappes: To gain skills in data analysis using R and apply them to effectively gain insight on real world problems. <br>
-   * Jun Song: To apply my knowledge of R to better communicate data sets to others. <br>
-   * Zachary F. Shansory: To improve my skills for parsing through datasets and obtaining values such as means, standard deviations, and more. Learning how to process data into impressive visualizations. <br>
-   * Drishti Vidyarthi: To learn how to analyze and understand data better using R. I also want to understand how studying these large sets of data can help us find solutions to larger scale problems. <br>
-* Communication Platform: We will be using a group text message chat to update each other on project changes, meetings, and anything else concerning the project. Our group will be meeting at least once a week to work on the project. <br>
-* Feedback/Communication Standards: We will do our best to divide the work and complete our assigned tasks in a timely manner. We will then look over each other’s work to make sure everything matches in our project and is running smoothly. We will provide one another with constructive criticism and help each other when needed. At our meetings we will delegate tasks, brainstorm ideas, and make plans for the following week.
 
-### 6.0 Questions for Teaching Team 
-No questions at the moment.
+### 5.0 Technical Description of Shiny App Pages <br>
+_Page 1_: Research Question/Background <br>
+
+_Page 2_: Forest Coverage Visualization <br>
+
+_Page 3_: Wood Removal Visualization <br>
+
+_Page 4_: Conclusion <br>
+
+_Page 5_: How to Help <br>
+
+_Page 6_: About Us <br>
+<br>
+Our shiny application allows the user to understand deforestation rates overtime in different countries. We loaded our pages by downloading the csv files from the gapminder website. We loaded it to the application using the read function. When creating our application, we used dyplr, ggplot 2, shiny, tidyr, maps, and mapproj to organize our data and create visualizations. In our repository for the application, we have “our app.R”, a directory with the data, and a README.md file. We created one main R studio file, titled “app.R” in which we had our ui and our server. Our ui code was organized by page and our server code was organized by our two visualizations, the map and the scatter plot. In our ui code, we split up our six pages and organized how our content would be displayed to the user. In our server code, we made our visualizations interactive so the user can see how forest coverage changed overtime in different countries and how wood removal occurred in different countries over the years. From our analysis of the rate of deforestation, we will answer questions regarding how effective current measures are at reducing deforestation and the effect of wood removal in the forest area. 
+
+### 6.0 Conclusion
+- Application focuses on how deforestation rates have changed overtime. 
+- Currently, a weakness in our application would be the overall design and theme because we are still discussing the best way to display the information. A strength of our report would be the way we scoped the project. Our content is well-tailored to our problem situation and we did a good job of presenting relevant information. 
+- Future research could be what we can do if current measures are not very effective. Another factor would be to look into how deforestation is affecting and being affected by other climate change factors. 
+
 
 ### 7.0 References <br>
 1. Figure 1 - The World Bank. “Forest Area (% of Land Area).” Actualitix World Data and Statistics, https://en.actualitix.com/country/wld/forest-area-by-country.php. <br>
@@ -69,3 +76,33 @@ No questions at the moment.
 4. Harris, Nancy, and Fred Stolle. “Forests Are in the Paris Agreement! Now What?” World Resources Institute, 26 Sept. 2018, www.wri.org/blog/2016/01/forests-are-paris-agreement-now-what.
 5. Schwartz, Jason. “6 Reasons Stopping Deforestation (Still) Matters.” Greenpeace USA, 16 Nov. 2015, www.greenpeace.org/usa/6-reasons-stopping-deforestation-still-matters/.
 6. “Data.” Gapminder, www.gapminder.org/data/.
+
+
+### Appendix 1: Data Dictionary
+| Variable Name | Description | Data Type | Measurement Type |
+| ------------- | ----------- | --------- | ---------------- |
+| country       | Name of the country | string | nominal |
+| year | The year in which the data was collected | numeric | interval |
+| forest_coverage_table | Forest coverage in a particular country/year | data frame | percentage |
+| wood_removal_table | Wood removed in a particular country/year | data frame | volume |
+| background | Displays the background tab in our shiny application | tabPanel | N/A |
+| forest_coverage_visualization | Displays the forest coverage map in our shiny application | tabPanel | N/A |
+| wood_removal_visualization | Displays the wood removal scatter plot in our shiny application | tabPanel | N/A |
+| conclusion | Displays the conclusion tab in our shiny application | tabPanel | N/A |
+| how_to_help | Displays ways people can help fight against deforestation | tabPanel | N/A |
+| about_page | Displays the about page tab in our shiny application | tabPanel | N/A |
+| my_ui | Holds the ui components of our shiny application | navbarPage | N/A |
+| my_server | A function of our server side of the shiny application | function | N/A |
+
+### Appendix 2: Reflections
+
+- Jun's Reflection goes here
+
+- Molly's Reflection goes here
+
+- Dristhi's Reflection goes here
+
+- Zach's Reflection goes here
+
+### Appendix 3: Use of Envisioning Cards
+(Edit here)
