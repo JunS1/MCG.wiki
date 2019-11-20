@@ -33,15 +33,14 @@ We will address this problem by understanding how the rates of deforestation hav
 **RQ #2:** How have deforestation rates changed overtime and how effective are current measures taken to reduce deforestation? 
 
 ### 3.0 Possible Data Sets <br>
-Data will be taken from https://www.gapminder.org/data/ under the _Environment_ → _Forestry_ tabs <br>
-**Data Set #1: Forest Coverage** <br>
-- A data set containing the percentage of total land area that has been covered with forest during the given year. Each row represents a different country while the columns represent different years. The years span from 1990 - 2015.
+Both of our datasets were created by developers and employees working at the Gapminder Foundation in Stockholm, Sweden (“About Gapminder”). 
+Dataset 1: The first dataset was constructed to describe how much land area across the globe is covered with forests from 1990-2015. The dataset was accessed through the Gapminder website (https://www.gapminder.org/data/). Gapminder retrieved the data from the Food and Agriculture Organization (FAO). Each observation in the first dataset lists a particular country, and each variable lists the specific year to be looked at. In terms of size, the dataset contains 189 different countries across 25 years. Some of the data points are not included in the Gapminder datasets, and will not be considered (as “NAs”) when performing data wrangling and making visualizations.
+Dataset 2: The second dataset was created to demonstrate the amount of wood removed (in cubic meters) for production of goods and services other than energy/fuel from 1990-2011. Similar to the first dataset, it spans across 189 different countries across 21 years. This data set was also accessed via the Gapminder website, which had processed the data from the FAO like in dataset 1. Each observation lists the country and each variable lists the specific year. Some of the data points are not included in the Gapminder datasets, and will not be considered (as “NAs”) when performing data wrangling and making visualizations. In addition, we had to use the gather function from the tidyr package to rearrange the data to make the scatter plot easier to make.<br>
 
-**Data Set #2: Wood Removal** <br>
-- A data set containing the amount of wood removed (volume of round wood over bark) for production of goods and services. Similar to the first data set, each row represents a different country and the columns represent different years. The years span from 1990 - 2011.
-
-**Data Set #3: Primary Forest Area** <br>
-- A data set containing the total area of forest land (in hectares) with native species, where there are no clearly visible indications of human activities and the ecological processes are not significantly disturbed. The rows are different countries while the columns are different years. The years span from 1990 - 2015.
+**Envisioning Card Use**: <br>
+Card 2: The Crossing National Boundaries card states that, “nations have different rules, customs, and infrastructure that affect the use of a technology.” This can pose as a weakness within our dataset, as we don’t know what each country’s laws or customs allow/prohibit when it comes to deforestation and logging. In other words, Australia may have more strict deforestation laws than we do here in the U.S. It would have been useful if Gapminder included information on what limits these different countries or regions have when it comes to cutting down trees and forests. This information could have alluded to reasons why certain countries had lower forest coverage or higher wood removal rates than others. <br>
+Card 3:
+Data Wrangling: We organized the data by creating an Excel spreadsheet and formatted the data from Gapminder to fit within each cell. Blank values from the datasets were not included when doing data wrangling/analysis. Then, we were able to convert the spreadsheet into a comma-separated values (csv) file which could be used in Rstudio. 
 
 ### 4.0 Info Visualizations <br>
 ![Forest Area Coverage](https://en.actualitix.com/doc/maps/wld/world-map-forest-area-by-country.jpg)
