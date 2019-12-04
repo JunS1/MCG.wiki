@@ -75,6 +75,8 @@ Our application analyzes rates of deforestation in different parts of the world 
 5. Nunez, Christina. “Deforestation and Its Effect on the Planet.” Deforestation Facts and Information, 25 Feb. 2019, www.nationalgeographic.com/environment/global-warming/deforestation/.
 6. Schwartz, Jason. “6 Reasons Stopping Deforestation (Still) Matters.” Greenpeace USA, 16 Nov. 2015, www.greenpeace.org/usa/6-reasons-stopping-deforestation-still-matters/.
 7. “Data.” Gapminder, www.gapminder.org/data/.
+8. “Ten Reasons to Reduce Tropical Deforestation.” Union of Concerned Scientists, 6 Aug. 2009, www.ucsusa.org/resources/ten-reasons-reduce-tropical-deforestation.
+9. “How Can We Stop Deforestation?” The World Counts, 14 May 2014, www.theworldcounts.com/stories/How-Can-We-Stop-Deforestation.
 
 
 ### Appendix 1: Data Dictionary
