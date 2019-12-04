@@ -72,8 +72,9 @@ Our application analyzes rates of deforestation in different parts of the world 
 2. Figure 2 - Verisk Maplecroft. "Deforestation Index 2019." https://www.maplecroft.com/risk-indices/deforestation-index/
 3. “Deforestation: Facts, Causes &amp; Effects.” LiveScience, Purch, 4 Apr. 2018, www.livescience.com/27692-deforestation.html.
 4. Harris, Nancy, and Fred Stolle. “Forests Are in the Paris Agreement! Now What?” World Resources Institute, 26 Sept. 2018, www.wri.org/blog/2016/01/forests-are-paris-agreement-now-what.
-5. Schwartz, Jason. “6 Reasons Stopping Deforestation (Still) Matters.” Greenpeace USA, 16 Nov. 2015, www.greenpeace.org/usa/6-reasons-stopping-deforestation-still-matters/.
-6. “Data.” Gapminder, www.gapminder.org/data/.
+5. Nunez, Christina. “Deforestation and Its Effect on the Planet.” Deforestation Facts and Information, 25 Feb. 2019, www.nationalgeographic.com/environment/global-warming/deforestation/.
+6. Schwartz, Jason. “6 Reasons Stopping Deforestation (Still) Matters.” Greenpeace USA, 16 Nov. 2015, www.greenpeace.org/usa/6-reasons-stopping-deforestation-still-matters/.
+7. “Data.” Gapminder, www.gapminder.org/data/.
 
 
 ### Appendix 1: Data Dictionary
