@@ -97,7 +97,7 @@ Our application analyzes rates of deforestation in different parts of the world 
 
 ### Appendix 2: Reflections
 
-- Jun's Reflection
+- Jun Song: The project mainly helped me learn about the trends of deforestation across the world. It was intriguing to see the changes in the amount of wood removal over the years, and it has lead me to come up with insightful conclusions about deforestation. Working with this group also helped me develop my communication skills as we needed to communicate well in order to avoid merge conflicts. In addition, I also learned the main aspects of shiny and how I can use the data sets to concisely display the information. The most frustrating part was creating the UI because I am not good at designing and knowing what the best option for the user is. With my other courses, I mainly worked on the back-end/server-side of the application so working on the server was fairly easy. In the future, I probably won't use R to create a web application. Though it has the functionality, creating a web application through other languages/frameworks such as React is a lot more applicable. In terms of myself as a coder, I did not really expand my ability to problem solve because I have taken other courses that already covered the same concepts. However, I did learn how to code in R. Overall, for data science, I would not use R. There are some syntax that I personally don't like. Python is becoming more popular in terms of data science, so that's probably what I would use if I were to do a data science project.
 
 - Molly's Reflection goes here
 
